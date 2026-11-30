@@ -5,10 +5,10 @@
      Leave a value empty ('') to hide it. Nothing is shown until you add it. */
   const CONFIG = {
     social: {
-              facebook: 'https://www.facebook.com/',
-              whatsapp: 'https://wa.me/+8801872105718',
-              linkedin: 'https://www.linkedin.com/in/mollah-ishtiaq-ahmed-2b4097389',
-              telegram: 'https://t.me/mollah_ishtiaq'
+              facebook: "https://www.facebook.com/jesun.mahmud.58",
+              whatsapp: "https://wa.me/8801778743640",
+              linkedin: "https://www.linkedin.com/in/md-jesun-mahmud-7b5298453",
+              telegram: "https://t.me/+8801778743640"
     }, // full profile URLs
     cvPdf: '',                                                         // e.g. 'assets/cv.pdf'
     certificates: [                                                    // add { title, img } items
