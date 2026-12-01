@@ -1,166 +1,232 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Md. Jesun Mahmud | Portfolio</title>
-<meta name="description" content="Portfolio of Md. Jesun Mahmud, a CSE student at Daffodil International University, Bangladesh.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23008A4B'/%3E%3Ctext x='32' y='43' font-size='32' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EI%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Lobster&family=Open+Sans:wght@400;600;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Md. Jesun Mahmud | CSE Student &amp; Aspiring Software Developer</title>
+  <meta name="description" content="Explore the portfolio of Md. Jesun Mahmud, a Computer Science and Engineering student at Daffodil International University, showcasing academic projects, technical skills, education, and programming interests.">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="keywords" content="Md. Jesun Mahmud, Jesun Mahmud, CSE student, Daffodil International University, software developer, programming">
+  <link rel="canonical" href="https://portfolio-jesun.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Md. Jesun Mahmud | CSE Student &amp; Aspiring Software Developer">
+  <meta property="og:description" content="Academic portfolio, projects, skills, education, and career interests of Md. Jesun Mahmud.">
+  <meta property="og:url" content="https://portfolio-jesun.vercel.app/">
+  <meta property="og:image" content="https://portfolio-jesun.vercel.app/assets/profile.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236366f1'/%3E%3Ctext x='32' y='43' font-size='32' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EJM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Md. Jesun Mahmud",
+    "email": "mahmud242-15-364@diu.edu.bd",
+    "address": {"@type": "PostalAddress", "addressCountry": "BD"},
+    "affiliation": {"@type":"CollegeOrUniversity","name":"Daffodil International University"},
+    "url": "https://portfolio-jesun.vercel.app/"
+  }
+  </script>
 </head>
 <body>
-<a class="skip" href="#home">Skip to content</a>
-<header class="nav" id="nav">
-  <a href="#home" class="brand"><span class="av"><b>MI</b><img src="assets/profile.jpg" alt="" onerror="this.remove()"></span>Md. Jesun Mahmud</a>
-  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i></button>
-  <nav id="menu" class="menu" aria-label="Main">
-    <a href="#home">Home</a><a href="#introduction">Introduction</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certificate">Certificate</a> <a href="#about">About Me</a>
-  </nav>
-</header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="Jesun Mahmud home">
+        <span class="brand-mark">JM</span>
+        <span>Jesun Mahmud</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#resume">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<main>
-<!-- HOME -->
-<section class="page" id="home" data-title="Home">
-  <div class="hero">
-    <div class="hero-in">
-      <div class="ht">
-        <h1>Welcome to My Portfolio</h1>
-        <h2>I'm Md. Jesun Mahmud</h2>
-        <h2>Department of Computer Science and Engineering</h2>
-        <h2>Daffodil International University</h2>
+  <main id="main">
+    <section class="section hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid page-shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">CSE Student <span aria-hidden="true">/</span> Aspiring Software Developer</p>
+          <h1 id="hero-title">Hello, I'm <span>Jesun Mahmud</span></h1>
+          <p class="typing-line"><span id="typing-text" aria-live="polite">CSE Student</span><span class="cursor" aria-hidden="true"></span></p>
+          <p class="hero-description">A Computer Science and Engineering student at Daffodil International University, passionate about programming, software development, and solving practical problems.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects"><i class="fa-solid fa-code"></i> View Projects</a>
+            <a class="button secondary" href="#contact"><i class="fa-solid fa-envelope"></i> Contact Me</a>
+            <a class="button ghost cv-download" href="#resume" hidden><i class="fa-solid fa-download"></i> Download CV</a>
+          </div>
+          <div class="social-links" id="hero-social" aria-label="Social profiles"></div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <img src="assets/profile.jpg" alt="Portrait of Md. Jesun Mahmud" width="800" height="800" fetchpriority="high">
+          </div>
+          <div class="status-card"><span></span> Open to learning opportunities</div>
+        </div>
       </div>
-      <div class="ring"><div class="photo"><i class="fa-solid fa-user"></i><small>Photo placeholder<br>assets/profile.jpg</small>
-        <img src="assets/profile.jpg" alt="Portrait of Md. Jesun Mahmud" onerror="this.remove()"></div></div>
-    </div>
-  </div>
-  <p class="quote">“Every challenge is just another puzzle to solve.”</p>
-</section>
+    </section>
 
-<!-- INTRODUCTION -->
-<section class="page" id="introduction" data-title="Introduction">
-  <div class="banner b1"><h2>Introduction</h2></div>
-  <div class="box intro">
-    <figure><div class="portrait"><i class="fa-solid fa-user"></i><small>Photo placeholder<br>assets/profile.jpg</small>
-      <img src="assets/profile.jpg" alt="Portrait of Md. Jesun Mahmud" loading="lazy" onerror="this.remove()"></div>
-      <figcaption>Md. Jesun Mahmud</figcaption></figure>
-    <div class="txt">
-      <h3 class="ttl">Introduction</h3>
-      <p>Hello! I'm <b>Md. Jesun Mahmud</b>, a student of the <b>Computer Science and Engineering (CSE) Department at Daffodil International University</b>, Bangladesh.</p>
-      <p>I am passionate about <b>programming, technology, software development, and problem-solving</b>. I enjoy learning new technologies, building projects, and continuously improving my technical skills.</p>
-      <p>Alongside my studies, I'm building my knowledge of <b>data structures, object-oriented programming, databases, and computer networking</b>, and I like turning classroom concepts into practical projects.</p>
-      <p>My goal is to become a <b>skilled software developer</b> and create useful, innovative solutions through technology.</p>
-    </div>
-  </div>
-</section>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="page-shell">
+        <div class="section-heading reveal"><p>About</p><h2 id="about-title">A student focused on continuous growth</h2></div>
+        <div class="about-grid">
+          <div class="glass-card reveal">
+            <h3>My journey</h3>
+            <p>I am studying Computer Science and Engineering at Daffodil International University. I am building a strong foundation in programming, data structures and algorithms, object-oriented programming, databases, and computer networking.</p>
+            <p>I enjoy applying classroom concepts to practical academic projects and continuously learning technologies that help me become a skilled and thoughtful software developer.</p>
+            <blockquote>"Every challenge is just another puzzle to solve."</blockquote>
+          </div>
+          <div class="facts-grid reveal">
+            <article><i class="fa-solid fa-building-columns"></i><div><span>University</span><strong>Daffodil International University</strong></div></article>
+            <article><i class="fa-solid fa-graduation-cap"></i><div><span>Department</span><strong>Computer Science &amp; Engineering</strong></div></article>
+            <article><i class="fa-solid fa-id-card"></i><div><span>Student ID</span><strong>242-15-364</strong></div></article>
+            <article><i class="fa-solid fa-location-dot"></i><div><span>Location</span><strong>Bangladesh</strong></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<!-- EDUCATION -->
-<section class="page" id="education" data-title="Education">
-  <div class="banner b2"><h2>Education</h2></div>
-  <div class="box">
-    <div class="edu"><div class="logo"><i class="fa-solid fa-graduation-cap"></i></div>
-      <div><h3 class="gt">Bachelor of Science in Computer Science and Engineering (B.Sc. in CSE)</h3>
-        <p><b>Institution:</b> Daffodil International University</p><p><b>Department:</b> Computer Science and Engineering</p><p><b>Status:</b> Running</p></div></div>
-    <hr>
-    <div class="edu"><div class="logo"><i class="fa-solid fa-book-open"></i></div>
-      <div><h3 class="gt">Higher Secondary Certificate (H.S.C)</h3>
-        <p><b>Institution:</b> Khulna Govt. Model School And College</p><p><b>Result:</b> GPA 4.75 out of 5.00</p></div></div>
-    <hr>
-    <div class="edu"><div class="logo"><i class="fa-solid fa-school"></i></div>
-      <div><h3 class="gt">Secondary School Certificate (S.S.C)</h3>
-        <p><b>Institution:</b> Metro Police Line High School</p><p><b>Result:</b> GPA 5.00 out of 5.00</p></div></div>
-  </div>
-</section>
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="page-shell">
+        <div class="section-heading reveal"><p>Education</p><h2 id="education-title">Academic background</h2></div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="glass-card education-card">
+              <span class="tag">Undergraduate</span>
+              <h3>Bachelor of Science in Computer Science and Engineering</h3>
+              <p><strong>Daffodil International University</strong></p>
+              <p>Student ID: 242-15-364</p>
+              <p class="status">Currently studying</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"><i class="fa-solid fa-book-open"></i></div>
+            <div class="glass-card education-card">
+              <span class="tag">HSC</span>
+              <h3>Higher Secondary Certificate</h3>
+              <p><strong>Khulna Govt. Model School and College</strong></p>
+              <p>GPA: <strong>4.75 out of 5.00</strong></p>
+              <button class="text-button certificate-open" type="button" data-src="assets/hsc.jpg" data-title="HSC Result"><i class="fa-solid fa-image"></i> Preview Certificate</button>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+            <div class="glass-card education-card">
+              <span class="tag">SSC</span>
+              <h3>Secondary School Certificate</h3>
+              <p><strong>Metro Police Line High School</strong></p>
+              <p>GPA: <strong>5.00 out of 5.00</strong></p>
+              <button class="text-button certificate-open" type="button" data-src="assets/ssc.jpg" data-title="SSC Result"><i class="fa-solid fa-image"></i> Preview Certificate</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<!-- EXPERIENCE -->
-<section class="page" id="experience" data-title="Experience">
-  <div class="banner b3"><h2>Experience</h2></div>
-  <div class="box exp">
-    <div class="logo"><i class="fa-solid fa-building-columns"></i></div>
-    <div>
-      <h3 class="ttl left">Academic Experience</h3>
-      <p><b>Bachelor of Science in Computer Science and Engineering (B.Sc. in CSE)</b><br><i>Daffodil International University</i></p>
-      <ul class="sq">
-        <li>Building theoretical and practical knowledge in programming, data structures, algorithms, databases, and networking.</li>
-        <li>Academic projects:
-          <ul class="sq">
-            <li><b>Movie Rating Database Management System</b> – an academic project to add, display, search, update, and organize movie information and ratings (C / database concepts).</li>
-            <li><b>Application of Data Structures in Agri-Business Problem Solving</b> – explores how arrays, linked lists, trees, graphs, and hash tables can solve agricultural business and land-management problems.</li>
-            <li><b>Networking Lab Activities</b> – router and switch configuration, IP addressing and subnetting, VLAN configuration, and connectivity testing using Cisco Packet Tracer.</li>
-          </ul></li>
-      </ul>
-    </div>
-  </div>
-</section>
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="page-shell">
+        <div class="section-heading reveal"><p>Skills</p><h2 id="skills-title">Technical skills &amp; tools</h2></div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
 
-<!-- SKILLS -->
-<section class="page" id="skills" data-title="Skills">
-  <div class="banner b4"><h2>Skills</h2></div>
-  <div class="box">
-    <h3 class="ttl">Technical Skills</h3>
-    <ul class="sq sk">
-      <li><b>Programming Languages:</b> C <em>Practicing</em>, C++ <em>Practicing</em>, Java <em>Learning</em></li>
-      <li><b>Computer Science:</b> Data Structures and Algorithms <em>Practicing</em>, Object-Oriented Programming <em>Learning</em>, Database Management Systems <em>Familiar</em>, Computer Networking <em>Familiar</em></li>
-      <li><b>Tools &amp; Software:</b> Microsoft Word <em>Familiar</em>, Microsoft PowerPoint <em>Familiar</em>, Cisco Packet Tracer <em>Familiar</em></li>
-    </ul>
-    <hr>
-    <h3 class="ttl">Other Skills</h3>
-    <ul class="sq sk"><li>Problem solving <em>Practicing</em></li><li>Presentation skills <em>Practicing</em></li></ul>
-  </div>
-</section>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="page-shell">
+        <div class="section-heading reveal"><p>Projects</p><h2 id="projects-title">Academic project showcase</h2></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
 
-<!-- CERTIFICATE -->
-<section class="page" id="certificate" data-title="Certificate">
-  <div class="banner b5"><h2>Certificate</h2></div>
-  <div class="box"><div class="certs" id="certs"></div></div>
-</section>
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="page-shell">
+        <div class="section-heading reveal"><p>Academic Experience</p><h2 id="experience-title">Coursework &amp; presentations</h2></div>
+        <div class="presentation-grid">
+          <article class="glass-card presentation reveal"><i class="fa-solid fa-network-wired"></i><h3>Underwater Communication Network</h3><p>Academic presentation covering architecture and communication concepts.</p></article>
+          <article class="glass-card presentation reveal"><i class="fa-solid fa-gauge-high"></i><h3>Delay &amp; Bandwidth Challenges</h3><p>Discussion of underwater communication delay and bandwidth limitations.</p></article>
+          <article class="glass-card presentation reveal"><i class="fa-solid fa-battery-half"></i><h3>Energy &amp; Harsh Environment</h3><p>Energy efficiency and operational challenges in harsh underwater environments.</p></article>
+          <article class="glass-card presentation reveal"><i class="fa-solid fa-people-group"></i><h3>Agile Software Development</h3><p>Academic overview of Agile principles and iterative software development.</p></article>
+          <article class="glass-card presentation reveal"><i class="fa-solid fa-arrows-spin"></i><h3>Dynamic Systems Development Method</h3><p>Coursework presentation about DSDM and iterative delivery practices.</p></article>
+          <article class="glass-card presentation reveal"><i class="fa-solid fa-list-check"></i><h3>Scrum Framework</h3><p>Academic study of Scrum roles, events, and artifacts.</p></article>
+        </div>
+      </div>
+    </section>
 
-<!-- CV -->
-<section class="page" id="cv" data-title="Curriculum Vitae">
-  <div class="banner b6"><h2>Curriculum Vitae</h2></div>
-  <div class="box cvbox">
-    <div class="cvph" id="cvph"><i class="fa-solid fa-file-lines"></i><p>CV preview placeholder</p></div>
-    <div><h3 class="ttl left">Curriculum Vitae</h3>
-      <p id="cvmsg">Add your CV: save it as <code>assets/cv.pdf</code> and set <code>cvPdf</code> in <code>script.js</code>.</p>
-      <a class="btn" id="cvbtn" href="#cv" hidden><i class="fa-solid fa-download"></i> Download CV</a></div>
-  </div>
-</section>
+    <section class="section" id="certificates" aria-labelledby="certificates-title">
+      <div class="page-shell">
+        <div class="section-heading reveal"><p>Certificates</p><h2 id="certificates-title">Academic certificates</h2></div>
+        <div class="certificate-grid" id="certificate-grid"></div>
+      </div>
+    </section>
 
-<!-- ABOUT -->
-<section class="page" id="about" data-title="About Me">
-  <div class="banner b7"><h2>About Me</h2></div>
-  <div class="green"><p>I'm Md. Jesun Mahmud, a Computer Science and Engineering student at Daffodil International University. I'm passionate about technology, programming, and problem-solving. I'm always eager to learn, grow, and contribute to building smarter and more useful technological solutions.</p></div>
-  <div class="box light">
-    <h3 class="ttl">Personal Information</h3>
-    <p><b>Name :</b> Md. Jesun Mahmud</p>
-    <p><b>University :</b> Daffodil International University (DIU)</p>
-    <p><b>Department :</b> Computer Science and Engineering (CSE)</p>
-    <p><b>Location :</b> Bangladesh</p>
-    <p><b>E-mail :</b> <a href="mailto:amim242-15-319@diu.edu.bd">amim242-15-319@diu.edu.bd</a></p>
-    <p><b>Hobbies :</b> Programming, Gaming, Travelling</p>
-    <hr>
-    <h3 class="ttl">Let's Connect</h3>
-    <p class="c">I am always interested in learning, sharing ideas, and connecting with people who love technology.</p>
-    <form id="form" novalidate>
-      <div class="f"><label for="name">Name</label><input id="name" name="name" autocomplete="name"><small id="e-name"></small></div>
-      <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><small id="e-email"></small></div>
-      <div class="f"><label for="subject">Subject</label><input id="subject" name="subject"><small id="e-subject"></small></div>
-      <div class="f"><label for="message">Message</label><textarea id="message" name="message" rows="5"></textarea><small id="e-message"></small></div>
-      <button class="btn" type="submit">Send Message</button>
-      <p class="ok" id="ok" role="status" aria-live="polite" hidden></p>
-    </form>
-  </div>
-</section>
-</main>
+    <section class="section" id="resume" aria-labelledby="resume-title">
+      <div class="page-shell resume-grid">
+        <div class="resume-preview reveal" id="resume-preview">
+          <i class="fa-solid fa-file-lines"></i>
+          <p class="resume-placeholder">CV preview unavailable</p>
+          <iframe id="resume-frame" title="Md. Jesun Mahmud CV preview" hidden></iframe>
+        </div>
+        <div class="resume-copy reveal">
+          <div class="section-heading left"><p>Resume / CV</p><h2 id="resume-title">Curriculum Vitae</h2></div>
+          <p id="resume-message">My CV PDF is not available yet.</p>
+          <a class="button secondary" id="resume-view" href="#" target="_blank" rel="noopener noreferrer" hidden><i class="fa-solid fa-arrow-up-right-from-square"></i> View CV</a>
+          <a class="button primary" id="resume-download" href="#" download hidden><i class="fa-solid fa-download"></i> Download CV</a>
+        </div>
+      </div>
+    </section>
 
-<footer class="foot">
-  <p>© 2026 Md. Jesun Mahmud. All Rights Reserved ✨</p>
-  <div class="soc" id="soc">
-    <a href="mailto:amim242-15-319@diu.edu.bd" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
-  </div>
-</footer>
-<script src="script.js"></script>
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="page-shell">
+        <div class="section-heading reveal"><p>Contact</p><h2 id="contact-title">Let's connect</h2></div>
+        <div class="contact-grid">
+          <aside class="glass-card contact-info reveal">
+            <h3>Get in touch</h3>
+            <p><i class="fa-solid fa-user"></i><span><small>Name</small>Md. Jesun Mahmud</span></p>
+            <p><a href="mailto:mahmud242-15-364@diu.edu.bd"><i class="fa-solid fa-envelope"></i><span><small>Email</small>mahmud242-15-364@diu.edu.bd</span></a></p>
+            <p><i class="fa-solid fa-location-dot"></i><span><small>Location</small>Bangladesh</span></p>
+            <div class="social-links" id="contact-social"></div>
+          </aside>
+          <form class="glass-card contact-form reveal" id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required><small></small></div>
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><small></small></div>
+            </div>
+            <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" required><small></small></div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="6" required></textarea><small></small></div>
+            <button class="button primary" id="send-button" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Md. Jesun Mahmud. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <dialog class="lightbox" id="lightbox" aria-label="Image preview">
+    <button class="lightbox-close" type="button" aria-label="Close preview"><i class="fa-solid fa-xmark"></i></button>
+    <img id="lightbox-image" alt="">
+    <div class="lightbox-footer"><h3 id="lightbox-title"></h3><a id="lightbox-download" href="#" download><i class="fa-solid fa-download"></i> Download</a></div>
+  </dialog>
+
+  <script src="script.js"></script>
 </body>
 </html>
